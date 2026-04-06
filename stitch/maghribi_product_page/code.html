@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fcf9f8",
+                    "primary-fixed": "#ffdad4",
+                    "inverse-surface": "#313030",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#221b00",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#c9a900",
+                    "background": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e5e2e1",
+                    "outline-variant": "#e9bcb5",
+                    "on-secondary-container": "#1e7241",
+                    "on-surface-variant": "#5f3f3a",
+                    "on-primary-fixed-variant": "#930100",
+                    "on-tertiary-container": "#4c3f00",
+                    "secondary": "#146c3c",
+                    "on-secondary-fixed-variant": "#00522a",
+                    "surface-container": "#f0eded",
+                    "primary": "#b70100",
+                    "on-primary": "#ffffff",
+                    "outline": "#946e68",
+                    "surface-bright": "#fcf9f8",
+                    "secondary-fixed": "#a1f5b7",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#00210d",
+                    "on-surface": "#1c1b1b",
+                    "tertiary": "#705d00",
+                    "on-primary-fixed": "#410000",
+                    "on-background": "#1c1b1b",
+                    "inverse-primary": "#ffb4a8",
+                    "inverse-on-surface": "#f3f0ef",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#e9c400",
+                    "primary-container": "#e60000",
+                    "surface-tint": "#c00000",
+                    "surface-container-high": "#eae7e7",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "on-primary-container": "#fff7f5",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffe16d",
+                    "on-tertiary-fixed-variant": "#544600",
+                    "secondary-fixed-dim": "#86d89d",
+                    "secondary-container": "#a1f5b7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 h-20 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">Maghribi Modern</div>
+<div class="hidden md:flex gap-8 font-headline tracking-tight text-sm font-semibold uppercase">
+<a class="text-red-700 dark:text-red-500 font-bold border-b-2 border-red-700 dark:border-red-500 pb-1" href="#">Collections</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-red-600 dark:hover:text-red-400 transition-colors duration-300" href="#">Artisans</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-red-600 dark:hover:text-red-400 transition-colors duration-300" href="#">Heritage</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-red-600 dark:hover:text-red-400 transition-colors duration-300" href="#">Limited Edition</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-zinc-600 hover:text-primary transition-colors cursor-pointer" data-icon="search">search</span>
+<span class="material-symbols-outlined text-zinc-600 hover:text-primary transition-colors cursor-pointer" data-icon="person">person</span>
+<div class="relative">
+<span class="material-symbols-outlined text-zinc-600 hover:text-primary transition-colors cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 flex items-center justify-center rounded-full">0</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: Editorial Product Showcase -->
+<section class="max-w-screen-2xl mx-auto px-8 py-12 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left: Asymmetrical Image Gallery -->
+<div class="lg:col-span-7 space-y-8">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-3xl -z-10 transition-transform group-hover:scale-105"></div>
+<img alt="Premium doudoune imperméable showcase" class="w-full aspect-[4/5] object-cover rounded-xl shadow-sm" data-alt="High-end waterproof puffer jacket with subtle Moroccan geometric patterns on sleeves, dark crimson fabric, studio lighting, dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpy9tx5MB17lMDNJ1kt5OqTJeZUYRnnJ-Wwqz6LzuiwToPdk9ypfkXtwpwy_d72m5l9iLM0YZV7mRMyOwUc3QxHanQocbFyIz9fFp_kNCSV1L_Tldy8ijtqsHJLe5FXZMxuZHQXv4lvwD193l3B2Vh1Y4_948KqEt6wLSfhkDsz-5cKQBIB9r9H16WVITO8dzFo42o2qq05faf2eGfF_nDMb5JKeZwYWpHo8c-_mp3B72zuUz6s1rcC-c4xEortWEeZkSFD0hFXFP8"/>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<img alt="Product detail shot" class="w-full aspect-square object-cover rounded-xl bg-surface-container-low" data-alt="Close-up detail of Moroccan tile-inspired embroidery on the collar of a high-performance jacket, emerald green thread on deep red fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiyUwfL7niKcCb5XneMVNjb60kIkDq6w2n_v07x2D8b_q9X-h17lIsrndDl32emuqmw2Itz58fYT9vUoXHFkzuT1G9P1cORVfRZGQmOnrr9ki8n8s7UAlge_mraSdUsP3PfpYNlKo7Mfy2c-Aacuh1G4T36IgMobxm8-ijF3HnIlwxCZ1Ar070uEC5AWdBahnm5EzdnrZwUs0jyn8MlcNcvMNEIk2ERqAiveHJtOjiggyrKqUIfYptEMse_jzcD6JSiX_9xhl24gp9"/>
+<div class="bg-surface-container-low rounded-xl flex flex-col justify-center p-10 space-y-4">
+<span class="text-primary font-headline font-bold text-xs uppercase tracking-widest">Heritage Material</span>
+<h3 class="text-xl font-headline font-semibold leading-tight">Artisanal patterns meet technical performance.</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Each jacket features hand-digitized patterns inspired by the Zellij of Fez.</p>
+</div>
+</div>
+</div>
+<!-- Right: Transactional & Configurator Area -->
+<div class="lg:col-span-5 sticky top-32 space-y-10">
+<div class="space-y-4">
+<nav class="flex items-center gap-2 text-xs font-label uppercase tracking-wider text-on-surface-variant">
+<span>Collections</span>
+<span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-bold">Limited Edition</span>
+</nav>
+<h1 class="text-5xl font-headline font-extrabold tracking-tighter leading-[1.1]">Doudoune imperméable Maghribi</h1>
+<div class="flex items-center gap-6">
+<span class="text-3xl font-headline font-bold text-primary">199,00 د.م.</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold font-label uppercase">In Stock</span>
+</div>
+</div>
+<!-- Color Selection -->
+<div class="space-y-4">
+<span class="block text-xs font-label font-bold uppercase tracking-widest text-on-surface-variant">Color: Deep Crimson</span>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full border-2 border-primary p-0.5 ring-offset-2 ring-primary">
+<div class="w-full h-full rounded-full bg-primary"></div>
+</button>
+<button class="w-10 h-10 rounded-full border-2 border-transparent p-0.5 transition-all hover:scale-110">
+<div class="w-full h-full rounded-full bg-secondary"></div>
+</button>
+<button class="w-10 h-10 rounded-full border-2 border-transparent p-0.5 transition-all hover:scale-110">
+<div class="w-full h-full rounded-full bg-inverse-surface"></div>
+</button>
+</div>
+</div>
+<!-- Size Selection -->
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="block text-xs font-label font-bold uppercase tracking-widest text-on-surface-variant">Select Size</span>
+<button class="text-xs font-bold underline text-primary">Size Guide</button>
+</div>
+<div class="grid grid-cols-4 gap-3">
+<button class="py-3 border-2 border-inverse-surface bg-inverse-surface text-inverse-on-surface text-sm font-bold font-label rounded-lg transition-colors">S</button>
+<button class="py-3 border-2 border-transparent bg-surface-container-low hover:bg-surface-container-high text-sm font-bold font-label rounded-lg transition-colors">M</button>
+<button class="py-3 border-2 border-transparent bg-surface-container-low hover:bg-surface-container-high text-sm font-bold font-label rounded-lg transition-colors">L</button>
+<button class="py-3 border-2 border-transparent bg-surface-container-low hover:bg-surface-container-high text-sm font-bold font-label rounded-lg transition-colors">XL</button>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="space-y-4 pt-4">
+<button class="w-full py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold text-lg rounded-xl shadow-lg hover:brightness-110 transition-all active:scale-[0.98] flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+                        Add to Gallery Bag
+                    </button>
+<a class="w-full py-5 bg-[#006233] text-white font-headline font-bold text-lg rounded-full flex items-center justify-center gap-3 hover:brightness-110 transition-all active:scale-[0.98]" href="https://wa.me/212600000000">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.522-2.961-2.638-.086-.117-.718-.955-.718-1.818 0-.863.453-1.287.614-1.455.161-.168.35-.21.467-.21.117 0 .234 0 .336.005.107.004.252-.041.394.301.144.351.492 1.203.536 1.291.044.088.073.19.015.307-.058.117-.088.19-.175.293-.088.102-.183.228-.263.307-.088.086-.179.18-.077.355.102.175.453.748.972 1.21.668.595 1.232.78 1.407.867.175.088.277.073.38-.044.102-.117.438-.511.555-.686.117-.175.234-.146.394-.088.161.058 1.022.482 1.197.57.175.088.292.131.336.204.044.073.044.423-.1.828zM12 0C5.373 0 0 5.373 0 12c0 2.123.55 4.119 1.517 5.86L0 24l6.32-1.657C7.94 23.35 9.9 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"></path>
+</svg>
+                        Commander via WhatsApp
+                    </a>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-3 gap-4 pt-4">
+<div class="flex flex-col items-center text-center space-y-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="local_shipping">local_shipping</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Livraison Express</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">100% Authentique</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="eco">eco</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Durable &amp; Tech</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Features & Bento Section -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-headline font-extrabold tracking-tighter">Artisanship Meets Innovation</h2>
+<p class="max-w-2xl mx-auto text-on-surface-variant">Inspired by the harsh Atlas winters and the intricate beauty of Moroccan architecture, our doudoune provides unparalleled warmth and cultural elegance.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature Card 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6">
+<div class="w-14 h-14 bg-primary/10 text-primary flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined text-3xl" data-icon="water_drop">water_drop</span>
+</div>
+<h3 class="text-2xl font-headline font-bold">Imperméable High-Tech</h3>
+<p class="text-on-surface-variant leading-relaxed">Nanotechnology-treated outer shell provides superior water resistance while maintaining breathability for urban comfort.</p>
+</div>
+<!-- Feature Card 2 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6 border-t-4 border-primary">
+<div class="w-14 h-14 bg-primary/10 text-primary flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined text-3xl" data-icon="draw">draw</span>
+</div>
+<h3 class="text-2xl font-headline font-bold">Zellij Embroidery</h3>
+<p class="text-on-surface-variant leading-relaxed">Hidden geometric patterns inside the hood and cuffs pay homage to traditional Moroccan mosaic craftsmanship.</p>
+</div>
+<!-- Feature Card 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6">
+<div class="w-14 h-14 bg-primary/10 text-primary flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined text-3xl" data-icon="thermostat">thermostat</span>
+</div>
+<h3 class="text-2xl font-headline font-bold">Advanced Insulation</h3>
+<p class="text-on-surface-variant leading-relaxed">Premium down filling rated for sub-zero temperatures, designed for the modern nomadic lifestyle.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="max-w-screen-2xl mx-auto px-8 py-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-4 space-y-8">
+<h2 class="text-4xl font-headline font-extrabold tracking-tighter">Community Voice</h2>
+<div class="space-y-4">
+<div class="flex items-baseline gap-2">
+<span class="text-6xl font-headline font-bold text-primary">4.9</span>
+<span class="text-on-surface-variant font-label text-sm font-bold uppercase">/ 5.0 Rating</span>
+</div>
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant text-sm">Based on 124 verified purchasers across Morocco and Europe.</p>
+</div>
+<button class="px-8 py-4 border-2 border-primary text-primary font-bold font-label uppercase text-sm rounded-xl hover:bg-primary hover:text-on-primary transition-all">Write a Review</button>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Review 1 -->
+<div class="p-8 bg-surface-container-low rounded-xl space-y-4">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold font-headline">Youssef A.</h4>
+<p class="text-xs text-on-surface-variant">Verified Buyer · Casablanca</p>
+</div>
+<div class="flex text-tertiary-container scale-75 origin-right">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-sm italic leading-relaxed text-on-surface-variant">"La qualité est exceptionnelle. Les motifs sur les manches sont subtils mais ajoutent une touche de luxe unique. Parfait pour le climat d'Ifrane."</p>
+</div>
+<!-- Review 2 -->
+<div class="p-8 bg-surface-container-low rounded-xl space-y-4">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold font-headline">Sarah L.</h4>
+<p class="text-xs text-on-surface-variant">Verified Buyer · Paris</p>
+</div>
+<div class="flex text-tertiary-container scale-75 origin-right">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-sm italic leading-relaxed text-on-surface-variant">"A beautifully modern take on heritage. It's incredibly warm yet feels lightweight. The red is deep and sophisticated."</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-zinc-50 dark:bg-zinc-900 border-t-0">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-screen-2xl mx-auto font-plus-jakarta text-sm leading-relaxed">
+<div class="space-y-6">
+<div class="text-lg font-bold text-zinc-900 dark:text-white">Maghribi Modern</div>
+<p class="text-zinc-500 dark:text-zinc-400">Crafting the future of Moroccan apparel by blending centuries of artisanal heritage with modern high-performance textiles.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-zinc-400 hover:text-primary cursor-pointer" data-icon="public">public</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-primary cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-primary cursor-pointer" data-icon="mail">mail</span>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-zinc-900 dark:text-white">The Brand</h4>
+<ul class="space-y-2 text-zinc-500 dark:text-zinc-400">
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Heritage</a></li>
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Artisans</a></li>
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Sustainability</a></li>
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Store Locator</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-zinc-900 dark:text-white">Assistance</h4>
+<ul class="space-y-2 text-zinc-500 dark:text-zinc-400">
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Customer Service</a></li>
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold uppercase tracking-widest text-zinc-900 dark:text-white">Newsletter</h4>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Join the circle for early access to limited drops.</p>
+<div class="flex border-b border-zinc-300 dark:border-zinc-700 pb-2">
+<input class="bg-transparent border-none outline-none flex-grow text-xs font-label" placeholder="email@address.com" type="email"/>
+<button class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-zinc-200 dark:border-zinc-800 text-center">
+<p class="text-xs text-zinc-400">© 2024 Maghribi Modern. Handcrafted Excellence.</p>
+</div>
+</footer>
+</body></html>

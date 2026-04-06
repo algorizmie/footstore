@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Maghribi Modern | Handcrafted Moroccan Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fcf9f8",
+                    "primary-fixed": "#ffdad4",
+                    "inverse-surface": "#313030",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#221b00",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#c9a900",
+                    "background": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e5e2e1",
+                    "outline-variant": "#e9bcb5",
+                    "on-secondary-container": "#1e7241",
+                    "on-surface-variant": "#5f3f3a",
+                    "on-primary-fixed-variant": "#930100",
+                    "on-tertiary-container": "#4c3f00",
+                    "secondary": "#146c3c",
+                    "on-secondary-fixed-variant": "#00522a",
+                    "surface-container": "#f0eded",
+                    "primary": "#b70100",
+                    "on-primary": "#ffffff",
+                    "outline": "#946e68",
+                    "surface-bright": "#fcf9f8",
+                    "secondary-fixed": "#a1f5b7",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#00210d",
+                    "on-surface": "#1c1b1b",
+                    "tertiary": "#705d00",
+                    "on-primary-fixed": "#410000",
+                    "on-background": "#1c1b1b",
+                    "inverse-primary": "#ffb4a8",
+                    "inverse-on-surface": "#f3f0ef",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#e9c400",
+                    "primary-container": "#e60000",
+                    "surface-tint": "#c00000",
+                    "surface-container-high": "#eae7e7",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "on-primary-container": "#fff7f5",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffe16d",
+                    "on-tertiary-fixed-variant": "#544600",
+                    "secondary-fixed-dim": "#86d89d",
+                    "secondary-container": "#a1f5b7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-item {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .bento-item:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar Implementation -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 h-20 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">
+                Maghribi Modern
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-manrope tracking-tight text-sm font-semibold uppercase text-red-700 dark:text-red-500 font-bold border-b-2 border-red-700 dark:border-red-500 pb-1" href="#">Collections</a>
+<a class="font-manrope tracking-tight text-sm font-semibold uppercase text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-red-600 dark:hover:text-red-400 transition-colors duration-300" href="#">Artisans</a>
+<a class="font-manrope tracking-tight text-sm font-semibold uppercase text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-red-600 dark:hover:text-red-400 transition-colors duration-300" href="#">Heritage</a>
+<a class="font-manrope tracking-tight text-sm font-semibold uppercase text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-red-600 dark:hover:text-red-400 transition-colors duration-300" href="#">Limited Edition</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-on-surface hover:text-primary transition-colors duration-300">search</button>
+<button class="material-symbols-outlined text-on-surface hover:text-primary transition-colors duration-300">person</button>
+<div class="relative">
+<button class="material-symbols-outlined text-on-surface hover:text-primary transition-colors duration-300">shopping_bag</button>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 flex items-center justify-center rounded-full font-bold">2</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: The Sovereign Gallery -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden bg-surface-container-low px-8">
+<div class="max-w-screen-2xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 z-10">
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter text-on-surface mb-6 leading-[0.9]">
+                        Tradition <br/><span class="text-primary italic font-medium">Reimagined</span>
+</h1>
+<p class="text-body-lg text-on-surface-variant max-w-md mb-10 text-lg leading-relaxed">
+                        Exquisite Moroccan craftsmanship meeting the silhouette of tomorrow. A collection born from the red sands of Marrakech and the modern pulse of Casablanca.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary hover:bg-primary-container text-on-primary px-10 py-5 rounded-xl font-bold text-lg flex items-center gap-2 transition-all hover:scale-95 duration-200 shadow-[0_20px_50px_rgba(183,1,0,0.15)] group">
+                            Discover
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="bg-surface-container-highest text-on-surface px-10 py-5 rounded-xl font-bold text-lg transition-all hover:bg-surface-dim">
+                            Our Heritage
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-6 relative h-[600px] lg:h-[800px]">
+<div class="absolute inset-0 bg-secondary/10 rounded-[2rem] -rotate-3 scale-95"></div>
+<img class="w-full h-full object-cover rounded-[2rem] shadow-2xl relative z-10 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Stunning portrait of a model in a premium modern Moroccan kaftan with intricate red embroidery against a minimal sun-drenched architecture background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf8X7zH8QRUrQaKGGipDy0kgfOhtMUmyGDzH163sGQaS1icxQ-OjvAusOV-WgE90uTWglpgRPbjfFPTISTCewZM3vEFTi8wi2NSgC6Ci6myF_1zEZojRnBqA2RZMfvf350TuQhVe7lu2OfMaLQ_4W3yMxvOsloVMyH1dByHxtMjQnIzYax--rS5bN_tb0LgmHtWyUVF-dhnYUhOtyuQH5hJj1SfVmeGJOblA6NE2Cz927cunfqFr_yHgCIiJcsK1LRJqcT9w352qlg"/>
+<div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl z-20 max-w-[240px]">
+<p class="font-label text-xs uppercase tracking-widest text-primary font-bold mb-2">Featured Collection</p>
+<p class="font-headline text-lg font-bold">Atlas Majesty '24</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Showcase: Moroccan Branding -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-sm mb-4 block">Handcrafted Excellence</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-on-surface leading-tight">Authentically Moroccan, Eternally Modern.</h2>
+</div>
+<div class="flex gap-4">
+<button class="w-14 h-14 rounded-full border-outline-variant border flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-14 h-14 rounded-full border-outline-variant border flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Large Bento Item -->
+<div class="md:col-span-2 md:row-span-2 bento-item group cursor-pointer overflow-hidden rounded-3xl bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up detail of luxurious dark green Moroccan silk fabric with gold embroidery textures and high-end fashion craftsmanship" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk68ZTXMQvYCk2CiraSuu4JLj5tljZwBpCC5AMQMNfv_KLPZJdnB1y0aO3IY7SXH6MA2DyibB50OEbxTnW_7y7m22i3JBA-m68n1ObW8KIOwEhJDqVKcSIUZtPjln5xeY5oGgyP7fgNoc7SFWtZp0fTQgmEbpgkqzjxhVMJHFYTVajMwegjn_Qhy5FKeEUuR3g8GiJjNwu_tz1oswdlCb6T1-4TD8N6gMvnOBJ8Novfpj1UtJJSY5-ehbCKyT5Uw1ZdtbQpKAOy4Fp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] opacity-80 mb-2 block">Premium Artisanship</span>
+<h3 class="text-3xl font-bold font-headline mb-4">The Silk Road Edit</h3>
+<button class="flex items-center gap-2 text-sm font-bold underline underline-offset-8 decoration-primary decoration-2">Shop Collection</button>
+</div>
+</div>
+<!-- Small Bento Item -->
+<div class="bento-item group cursor-pointer rounded-3xl bg-secondary p-8 flex flex-col justify-between text-on-secondary h-[300px]">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<div>
+<h3 class="text-xl font-bold font-headline mb-2">Heritage Star</h3>
+<p class="text-sm opacity-80 leading-relaxed">Each piece features our signature hand-stitched emblem.</p>
+</div>
+</div>
+<!-- Image Bento Item -->
+<div class="bento-item group cursor-pointer overflow-hidden rounded-3xl bg-surface-container h-[300px]">
+<div class="h-full w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Abstract view of Moroccan architecture arches with strong geometric shadows and warm terracotta tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMo9ovLFKQj2Uq14GuiT3lvzcZx7kccUKqt8L7lHMc48xFa3CylGFC37INdkTU8j25B8Wd8MxPvAnkbAJQXjVdDBaHcmNZmam4Y0uF8Cli6Fxc6xFL4uvvC7LfjceligZ02mNl2PlIJJQwVZ9DWXb6zimYgbv3r5bVLToQWL1a6ck4hs8g3J5loTSxHl0gX9dkqvR_ucEg8R5mLvpoL129L2WBvVDXTgbHK8kOZJjhsK-uO_yXSx0ij9gUrKCmgBmS3vVXJm3lGK92')"></div>
+</div>
+<!-- Text Centered Bento Item -->
+<div class="md:col-span-2 bento-item bg-tertiary-container/10 p-12 rounded-3xl flex flex-col justify-center items-center text-center border border-tertiary-container/20">
+<h3 class="text-tertiary font-headline text-3xl font-bold mb-4">Limited to 100 Pieces</h3>
+<p class="text-on-surface-variant max-w-md mb-6">Our 'Medina Nights' drop features numbered certificates of authenticity signed by the lead artisan.</p>
+<a class="text-primary font-bold hover:tracking-widest transition-all" href="#">Explore Exclusive Drops</a>
+</div>
+</div>
+</section>
+<!-- Testimonial Section: The Living Heritage -->
+<section class="bg-surface-container py-32 px-8 overflow-hidden">
+<div class="max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="absolute -top-12 -left-12 text-[12rem] font-headline font-black text-primary/5 leading-none pointer-events-none">"</div>
+<p class="font-headline text-3xl md:text-4xl font-semibold leading-snug text-on-surface mb-12 relative z-10 italic">
+                            "Maghribi Modern isn't just apparel; it's an heirloom. The way they've captured the soul of Marrakech in a piece that feels right at home in Manhattan is pure magic."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-primary overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a sophisticated female fashion critic with a warm smile in an editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ7J4yzOTPlN6bH6g1vgyEDadKFgb4Kh4XH6QE51CegVlOLq-YoM3XsDTjIGfI5GFj2izutC1dZ-VzqwmtrIeaI1PrMVv7T6gPR0SkIzsUHlYEXSIfTPRMsGhPAGujWCa2y_Zt5uKjX6HThnV3-CCcv1neXlSPLMqHfoaxD4K1ne1SCZZ04nk6eNzE9qNVb2jTNpHv3FR-dV-s3LyXt3H_uZMPYt4j7u4A5xB4RDmNraF5uJwj_c_CQatpm8d68FzA3KhO1JAtT5ev"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Layla El-Fassi</p>
+<p class="text-on-surface-variant text-sm">Creative Director, Vogue Arabia</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="h-64 rounded-2xl bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Model wearing modern Moroccan lifestyle accessories in a minimal white studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD88rrSKmk2lJ913ffQbn0MMV7BMRJarlw8DhwA8bHit_teWLF-UzVBYolyyxfzeOXM_g-ns9Lt8Bg-b2Zn5_2IBRPLthyBlUPK3PlE7Vl21tvNvU14l2KJcNe8YKUaDJytTPs1MVAK7oUYa23uIt7fmo6D1aMFfK738pkmJ-COyhKdTuNPkNJ_sMQUxs0pHD86frkDLMeDg-Gm3VDAgzreTMAE2eVVAgTBUB7_tK2FrPYdHeX1ueDcNhcfvpTwhkCgph6Z16lU-asC"/>
+</div>
+<div class="h-40 rounded-2xl bg-primary flex items-center justify-center">
+<span class="text-on-primary font-headline font-bold text-4xl">4.9/5</span>
+</div>
+</div>
+<div class="pt-12 space-y-4">
+<div class="h-40 rounded-2xl bg-secondary-container flex items-center justify-center p-8 text-center">
+<p class="text-on-secondary-container font-bold text-sm">Sustainability Certified Craftsmanship</p>
+</div>
+<div class="h-64 rounded-2xl bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Young man in modern tailored linen shirt looking thoughtfully away" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR9pRAukcYGPQ6gdpdhnP9uGH7Uj2i9KZby7IKmZWRFPiiHOeHHBaIwZEXaB6X5JLz2OGtsCOyngu42zkwanRMBM12ZL_Ok46Jdgz8vip_n2SwxWBABOmhqsKwC16_dNEqE2FCmo_xrOgmvCmfRyY29K6_N-4fOcGBzbpMT_jkV7l8nAL7uA-K-SZHpPP7GxTnyY1r2hNOLxnaREq5f6VLHiYjbqyDeRZa43sGmh_dxRkTT__d8XwSVMRqDGjkBRS_lIXNQ14VMsHC"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community -->
+<section class="py-24 px-8 max-w-screen-xl mx-auto text-center">
+<div class="bg-surface-container-lowest rounded-[3rem] p-16 md:p-24 border border-outline-variant/10 shadow-sm">
+<h2 class="font-headline text-4xl font-bold mb-6">Join the Modern Heritage</h2>
+<p class="text-on-surface-variant mb-10 max-w-lg mx-auto">Get early access to limited drops and stories from our artisans in the Atlas mountains.</p>
+<div class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-1 bg-surface-container-high border-none rounded-xl px-6 py-4 focus:ring-2 focus:ring-primary" placeholder="Enter your email" type="email"/>
+<button class="bg-on-surface text-surface px-8 py-4 rounded-xl font-bold hover:bg-primary transition-colors">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Implementation -->
+<footer class="bg-zinc-50 dark:bg-zinc-900 w-full border-t-0">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
+<div class="md:col-span-1">
+<div class="text-lg font-bold text-zinc-900 dark:text-white mb-6">Maghribi Modern</div>
+<p class="font-plus-jakarta text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 mb-8 max-w-xs">
+                    Handcrafting the future of Moroccan luxury with respect for our past and vision for our tomorrow.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-zinc-200 dark:bg-zinc-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+<a class="w-10 h-10 rounded-full bg-zinc-200 dark:bg-zinc-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">camera_alt</span></a>
+<a class="w-10 h-10 rounded-full bg-zinc-200 dark:bg-zinc-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">alternate_email</span></a>
+</div>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-bold text-sm uppercase tracking-widest mb-6">Collections</h4>
+<ul class="space-y-4 font-plus-jakarta text-sm">
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Atlas Majesty</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Medina Nights</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Casablanca Corporate</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Limited Edition</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-bold text-sm uppercase tracking-widest mb-6">About</h4>
+<ul class="space-y-4 font-plus-jakarta text-sm">
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Sustainability</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Our Artisans</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Heritage Story</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Store Locator</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-bold text-sm uppercase tracking-widest mb-6">Service</h4>
+<ul class="space-y-4 font-plus-jakarta text-sm">
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Customer Service</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-zinc-200 dark:border-zinc-800 text-center">
+<p class="font-plus-jakarta text-xs text-zinc-500 dark:text-zinc-400">
+                © 2024 Maghribi Modern. Handcrafted Excellence.
+            </p>
+</div>
+</footer>
+<!-- Floating WhatsApp CTA (Mandated) -->
+<a class="fixed bottom-8 right-8 bg-[#006233] text-white p-4 rounded-full shadow-2xl flex items-center justify-center z-50 hover:scale-110 transition-transform group" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 ease-in-out whitespace-nowrap font-bold text-sm ml-0 group-hover:ml-3">Artisan Concierge</span>
+</a>
+</body></html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#002682",
+                        "tertiary": "#ffb4a1",
+                        "surface-container-high": "#2a2a2a",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary-fixed": "#e5e2e1",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-fixed-variant": "#474646",
+                        "on-primary-fixed-variant": "#0038b6",
+                        "surface-dim": "#131313",
+                        "on-error": "#690005",
+                        "tertiary-fixed-dim": "#ffb4a1",
+                        "tertiary-fixed": "#ffdbd2",
+                        "on-tertiary-fixed-variant": "#891e00",
+                        "surface-tint": "#b7c4ff",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "on-surface": "#e5e2e1",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "inverse-primary": "#004ced",
+                        "primary": "#b7c4ff",
+                        "surface-bright": "#3a3939",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface": "#131313",
+                        "background": "#131313",
+                        "on-tertiary-container": "#ffddd5",
+                        "on-secondary": "#313030",
+                        "secondary": "#c8c6c5",
+                        "on-secondary-container": "#bab8b7",
+                        "outline": "#8d90a2",
+                        "on-tertiary-fixed": "#3c0800",
+                        "on-primary-container": "#dfe3ff",
+                        "secondary-container": "#4a4949",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary": "#611300",
+                        "primary-container": "#0052ff",
+                        "outline-variant": "#434656",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed": "#001452",
+                        "on-background": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#c3c5d9",
+                        "primary-fixed": "#dde1ff",
+                        "surface-container-low": "#1c1b1b",
+                        "error": "#ffb4ab",
+                        "tertiary-container": "#bf3003",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-variant": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body { background-color: #131313; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .noir-gradient-bg {
+            background: linear-gradient(180deg, rgba(19,19,19,0) 0%, rgba(19,19,19,1) 100%);
+        }
+        .blue-glow-hover:hover {
+            box-shadow: 0 0 30px rgba(0, 82, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface antialiased selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-[#131313]/80 backdrop-blur-xl transition-colors duration-500">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<span class="text-2xl font-black tracking-tighter text-[#0052FF] dark:text-[#b7c4ff] font-headline uppercase">LUMINOUS</span>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-[#0052FF] dark:text-[#b7c4ff] border-b-2 border-[#0052FF] pb-1" href="#">Experience</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-on-surface-variant/70 dark:text-gray-400 hover:text-[#0052FF] hover:scale-105 transition-transform duration-300" href="#">Gallery</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-on-surface-variant/70 dark:text-gray-400 hover:text-[#0052FF] hover:scale-105 transition-transform duration-300" href="#">Services</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-on-surface-variant/70 dark:text-gray-400 hover:text-[#0052FF] hover:scale-105 transition-transform duration-300" href="#">Reviews</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded font-headline font-bold text-sm tracking-tight hover:scale-105 transition-all active:scale-95">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex flex-col justify-center px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="text-primary font-headline font-bold tracking-[0.2em] text-xs uppercase mb-6 block">Beyond the Spectrum</span>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-tighter leading-[0.9] text-on-surface mb-8">
+                        The Edge of <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-container to-primary">Light.</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-lg mb-10 leading-relaxed font-light">
+                        Experience a cinematic fusion of high-performance technology and minimalist architectural design. Curated for the few who demand precision.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-r from-primary-container to-primary text-on-primary-container px-8 py-4 rounded font-headline font-bold uppercase tracking-widest text-sm blue-glow-hover transition-all">
+                            Explore Collection
+                        </button>
+<button class="bg-transparent border border-outline-variant/20 hover:bg-surface-bright transition-colors text-on-surface px-8 py-4 rounded font-headline font-bold uppercase tracking-widest text-sm">
+                            View Film
+                        </button>
+</div>
+</div>
+<div class="relative lg:h-[600px] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Futuristic high-tech device on a minimalist dark glass surface with vibrant electric blue rim lighting and cinematic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6-aYmZeubqgY4qFhUaZfphLZbe55BGkCWyegZV_zp8Ix4yomAGph-BOzMcu5uKJEPuonHRo0N8Vzjt3Jp-ONZcT9jkLRBAhMukuhPKgN4cuZscGPZVmd0FRpiqwticydwqWW2iDVzh-Rf38tKHOJGRt5ExJJ_kcyTJTcy3nUyo9impEibEKJDykwCiUp5SYbZimqGMhK8CASLZPdIhoWnaBQpWRt7ZOgADYInHNLFf6qbmPcY022N3rauWMWz7NKJyxjogNrFGS51"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+</div>
+<!-- Decorative Light Sweep -->
+<div class="absolute -bottom-48 -right-48 w-96 h-96 bg-primary/10 blur-[120px] rounded-full"></div>
+</section>
+<!-- Bento Grid Benefits -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div>
+<h2 class="text-4xl font-headline font-bold tracking-tight mb-4">Engineered <br/>for Brilliance.</h2>
+<div class="h-1 w-24 bg-primary-container"></div>
+</div>
+<p class="text-on-surface-variant max-w-md text-right">Our philosophy centers on the removal of the unnecessary, leaving only the essential core of performance.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Bento Item 1 -->
+<div class="md:col-span-2 bg-surface-container-low rounded-xl p-10 flex flex-col justify-between min-h-[400px] hover:bg-surface-container transition-all group border-none">
+<div class="max-w-md">
+<span class="material-symbols-outlined text-primary text-4xl mb-6 group-hover:scale-110 transition-transform">bolt</span>
+<h3 class="text-2xl font-headline font-bold mb-4">Instant Synchronicity</h3>
+<p class="text-on-surface-variant font-light">Zero latency across all peripheral channels. Experience response times that anticipate your intent before the action is complete.</p>
+</div>
+<div class="mt-8 overflow-hidden rounded-lg h-32">
+<img class="w-full h-full object-cover opacity-50 group-hover:scale-110 transition-transform duration-700" data-alt="Abstract digital network visualization with glowing fiber optic lines in deep blue and purple hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPYpOLmIKdruRw-Bc6kKYflwXZUdytwVjDt0PqeK6CfN75QI3boL8VrglAfGrA4VDS9Svn4M4QDw0bPgdhdzqAaJPTamIXxEa8dE-vTkB05AcZtmr3sfENlaidimH3W2maqP6dIIzvecrLhpnI-P9oVgCU3MYX6K9m1CACh-yFjxxUCFsXSZMLVOhxGoUWanLrwOriuRp-drJd2Bkdk2foaVi9IwNVmaq7djxxePd6Vo_7ev9UNJHB1HIVXUMEhJjYnEQvS11D5xW7"/>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="bg-surface-container-high rounded-xl p-10 flex flex-col justify-between hover:bg-surface-bright transition-all group">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6">shield_with_heart</span>
+<h3 class="text-2xl font-headline font-bold mb-4">Carbon Core</h3>
+<p class="text-on-surface-variant font-light">Sustainable materials meet military-grade durability. Built for the long journey.</p>
+</div>
+<div class="pt-8 border-t border-outline-variant/10 mt-auto">
+<span class="text-xs font-headline font-bold uppercase tracking-widest text-primary">Durability Standard 8.0</span>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="bg-surface-container-highest rounded-xl p-10 flex flex-col justify-between hover:scale-[1.02] transition-all group">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6">auto_awesome</span>
+<h3 class="text-2xl font-headline font-bold mb-4">Aura Sync</h3>
+<p class="text-on-surface-variant font-light">Intelligent ambient lighting that adapts to your environment and circadian rhythm.</p>
+</div>
+<img class="w-full h-32 object-cover rounded-lg mt-8 filter grayscale group-hover:grayscale-0 transition-all" data-alt="Minimalist dark interior with soft blue accent lighting hidden behind wall panels" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjZPGYKnNp0JGmUn4Fu-5djZBEXBtL8omwKn3BKuvTT5rrz1iTiJgDoeD1uk2Yjyqs5COeYQW21D7dDl66Q-e7di9heiO-fs8LIpDzDr-tqvYAZEUHrwMny1k-KcN_JOlSdMAVEA0DAmF-8vxIhH433fWsB6gtepLtlspH4dwuqfao417huqu8NbWfx1NdD9dXDM1Exq-x5TE42L1zN0Z_7ZRPNPm7EKdHctZCTgmzEuV6poAiztlx9KGAK7Dk6bvTs5_uGJnfe9c4"/>
+</div>
+<!-- Bento Item 4 -->
+<div class="md:col-span-2 bg-surface-container-low rounded-xl p-10 flex flex-col md:flex-row gap-8 items-center hover:bg-surface-container transition-all">
+<div class="flex-1">
+<h3 class="text-2xl font-headline font-bold mb-4">Architectural Integrity</h3>
+<p class="text-on-surface-variant font-light mb-6">Designed in collaboration with world-class architects to ensure every curve serves a structural and aesthetic purpose.</p>
+<button class="text-primary font-bold uppercase tracking-widest text-xs flex items-center gap-2 group">
+                            Read the Story 
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="w-full md:w-1/2 h-48 bg-surface-container-highest rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern geometric skyscraper facade with reflective glass and sharp shadows under a clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqG50ckcSg-JJhHmlTbvyW1RK2GcOxP2oVY3cpPkJ-Na4P0uXxGW6M3_8VV2Rm9HLu3hHHeqR2847aShBcKjVUVV5fUDONpWN0B36SJdcK1Kgpkv6Z40Nf56EmkxhBiNu97Gw9m3cmJl9S9Qg6lV1VoMoKZHvzGHV6Iw4r0BIkpsqK5UlFJNyTTL0OLZ1bnP1ACweqMmS84nn-lXchponAyeHjYt4qY5bV4UrPd4pi_2GMa5HWSsM5BlYzlUe51sPfRiXGE-qI1SzJ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials/Social Proof -->
+<section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-24">
+<h2 class="text-xs font-headline font-bold uppercase tracking-[0.4em] text-primary mb-4">Voices of Vision</h2>
+<p class="text-4xl font-headline font-bold tracking-tight">The Luminous Standard</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Testimonial 1 -->
+<div class="space-y-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl font-light italic leading-relaxed text-on-surface">"The shift from standard tech to Luminous was like moving from a dark room into daylight. The precision is unmatched."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Portrait of a professional man in a dark turtleneck looking thoughtfully into the distance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGB0NOyiQtFBBl22nwqXJSVDEH3wM7HKwZVUhMuoEmsVf9SKQ00wy6ZcXN4xmg9q7Kh9wrs7FYiFDCTgymttsyw_I78Zy-Y-9ABbHdScaTseyQkWgHeK3M1-B_lBfKN-I9cOrx9M6Z1pfUnSoYhPgayTzudB36-Bmwvc4NdeDIOVT-8aYKQ-iu_CFGrTj-i-s7Z005RqdtGivf-zLFfasZUwu0KFtkdmDc-6zNz-l9056etleMdt0yBpM6fjieEJo4u0fG6BF_7KRd"/>
+</div>
+<div>
+<p class="font-bold text-sm">Marcus Aris</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Lead Designer, Vertex</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="space-y-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl font-light italic leading-relaxed text-on-surface">"Minimalist in form, maximalist in impact. It's rare to find hardware that feels like poetry in use."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Portrait of a woman with a confident expression and stylish short hair in an editorial studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq3Yg1e8gvL-k1bJmQ8L25upWZ5E7NWPKK8MQw4r2AH-SVI5m3TA0PyXs9MkzufmpIm773mWhvGgZ8fdEUBmIyyiHHMIxKtOS3ph-XQShbd6v2u29PVGiUbGggDuxrWM0VWohYUcnG4SZ_ENbV1x-uNaCJR9IhB96jS0A47y6PyMTPUyXnCGuHOAjBvTPzzvuy5LuJ3Rrb_u1F59MKQsGX3JreBFnXj-fmp4CP1tcVh7XmmGLA4wNutsmW2H7UDgnxqurzfgk6k4t5"/>
+</div>
+<div>
+<p class="font-bold text-sm">Elena Thorne</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Founder, Noir Agency</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="space-y-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl font-light italic leading-relaxed text-on-surface">"Every interaction feels intentional. Luminous hasn't just changed my workflow; it's changed my perspective."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young creative professional with glasses and a soft smile, natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2iKEtg3ntQp5z9Ukoqq6BZr9mmRM1NhpSRHgjv6Y1wggPE-Olax3t9SB9WxraMDhLwgMsGdQmaEbWpWGz8r4j_pQTtpq9TM2fmxuYNBF8U65iUCrBUwSc0FnmfNpPPzxc6q1mmRE0WQ8glycYGuiMzEhs7FSohGReyZqD7l_Nxyz9bvc86VYbObK0_OgnLrmHnNYbTpHRU1QZVLrv_9HKc4iV1ESYogPzxim-QAwpa8OmW99oNX3wRWH0OpCs0dnSc02GCz8Vzu-0"/>
+</div>
+<div>
+<p class="font-bold text-sm">David Chen</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Director, Shift Global</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary CTA -->
+<section class="py-40 px-8 relative overflow-hidden">
+<div class="max-w-4xl mx-auto text-center z-10 relative">
+<h2 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter mb-8 leading-tight">
+                    Ready to Step into the <span class="text-primary italic">Luminous</span> Void?
+                </h2>
+<p class="text-on-surface-variant text-xl mb-12 max-w-2xl mx-auto">
+                    Secure your position at the frontier of high-end performance. Limited availability for our Noir Edition release.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-primary text-on-primary px-10 py-5 rounded font-headline font-bold uppercase tracking-widest text-sm transition-all hover:shadow-[0_0_40px_rgba(183,196,255,0.4)]">
+                        Pre-Order Now
+                    </button>
+<button class="bg-transparent border border-outline-variant text-on-surface px-10 py-5 rounded font-headline font-bold uppercase tracking-widest text-sm hover:bg-surface-bright transition-all">
+                        Technical Specs
+                    </button>
+</div>
+</div>
+<!-- Atmospheric background elements -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[600px] bg-primary/5 blur-[150px] -z-10 rounded-full"></div>
+<div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#131313] dark:bg-[#131313] w-full py-12 px-8 tonal-shift bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto space-y-8 md:space-y-0">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="text-lg font-bold text-white font-headline tracking-tighter uppercase">Luminous Noir</span>
+<p class="font-inter text-sm tracking-wide text-gray-500">© 2024 Luminous Noir. All rights reserved.</p>
+</div>
+<div class="flex gap-10">
+<a class="font-inter text-sm tracking-wide text-gray-500 hover:text-white transition-opacity duration-300" href="#">Privacy Policy</a>
+<a class="font-inter text-sm tracking-wide text-gray-500 hover:text-white transition-opacity duration-300" href="#">Terms of Service</a>
+<a class="font-inter text-sm tracking-wide text-gray-500 hover:text-white transition-opacity duration-300" href="#">Contact Support</a>
+</div>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

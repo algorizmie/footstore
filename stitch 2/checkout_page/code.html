@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | LUMINOUS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#002682",
+                    "tertiary": "#ffb4a1",
+                    "surface-container-high": "#2a2a2a",
+                    "inverse-surface": "#e5e2e1",
+                    "secondary-fixed": "#e5e2e1",
+                    "inverse-on-surface": "#313030",
+                    "on-secondary-fixed-variant": "#474646",
+                    "on-primary-fixed-variant": "#0038b6",
+                    "surface-dim": "#131313",
+                    "on-error": "#690005",
+                    "tertiary-fixed-dim": "#ffb4a1",
+                    "tertiary-fixed": "#ffdbd2",
+                    "on-tertiary-fixed-variant": "#891e00",
+                    "surface-tint": "#b7c4ff",
+                    "primary-fixed-dim": "#b7c4ff",
+                    "on-surface": "#e5e2e1",
+                    "surface-container": "#201f1f",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "inverse-primary": "#004ced",
+                    "primary": "#b7c4ff",
+                    "surface-bright": "#3a3939",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface": "#131313",
+                    "background": "#131313",
+                    "on-tertiary-container": "#ffddd5",
+                    "on-secondary": "#313030",
+                    "secondary": "#c8c6c5",
+                    "on-secondary-container": "#bab8b7",
+                    "outline": "#8d90a2",
+                    "on-tertiary-fixed": "#3c0800",
+                    "on-primary-container": "#dfe3ff",
+                    "secondary-container": "#4a4949",
+                    "surface-container-highest": "#353534",
+                    "on-tertiary": "#611300",
+                    "primary-container": "#0052ff",
+                    "outline-variant": "#434656",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-fixed": "#001452",
+                    "on-background": "#e5e2e1",
+                    "error-container": "#93000a",
+                    "on-surface-variant": "#c3c5d9",
+                    "primary-fixed": "#dde1ff",
+                    "surface-container-low": "#1c1b1b",
+                    "error": "#ffb4ab",
+                    "tertiary-container": "#bf3003",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-variant": "#353534"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #131313;
+        color: #e5e2e1;
+      }
+      .glass-panel {
+        background: rgba(32, 31, 31, 0.7);
+        backdrop-filter: blur(20px);
+      }
+      .noir-shadow {
+        box-shadow: 0 40px 60px -5px rgba(14, 14, 14, 0.4);
+      }
+      .blue-glow {
+        background: linear-gradient(135deg, #0052ff 0%, #b7c4ff 100%);
+      }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar Suppressed for Transactional Focus as per Shell Visibility Rule -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<span class="text-2xl font-black tracking-tighter text-[#0052FF] dark:text-[#b7c4ff] font-headline">LUMINOUS</span>
+<div class="flex items-center gap-2 text-on-surface-variant/70 text-sm font-label uppercase tracking-widest">
+<span class="material-symbols-outlined text-xs">lock</span>
+                Secure Checkout
+            </div>
+</div>
+</header>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left Column: Form Fields -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Shipping Section -->
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-bold text-sm">1</span>
+<h2 class="text-3xl font-headline font-bold tracking-tight">Shipping Details</h2>
+</div>
+<div class="space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">First Name</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="Julian" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">Last Name</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="Noir" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="julian@luminous.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">Shipping Address</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="123 Midnight Gallery Blvd" type="text"/>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<div class="col-span-1 space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">City</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="New York" type="text"/>
+</div>
+<div class="col-span-1 space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">State</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="NY" type="text"/>
+</div>
+<div class="col-span-1 space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">ZIP</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="10001" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Payment Section -->
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-bold text-sm">2</span>
+<h2 class="text-3xl font-headline font-bold tracking-tight">Payment Method</h2>
+</div>
+<div class="bg-surface-container-low rounded-xl p-8 space-y-8">
+<div class="flex gap-4 mb-4">
+<div class="flex-1 bg-surface-container-high p-4 rounded-lg flex items-center justify-between cursor-pointer border-2 border-primary">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">credit_card</span>
+<span class="font-medium text-sm">Credit Card</span>
+</div>
+<div class="w-4 h-4 rounded-full border-4 border-primary bg-on-primary"></div>
+</div>
+<div class="flex-1 bg-surface-container p-4 rounded-lg flex items-center justify-between cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-medium text-sm">Digital Pay</span>
+</div>
+<div class="w-4 h-4 rounded-full border-2 border-outline"></div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">Card Number</label>
+<div class="relative">
+<input class="w-full bg-surface-container-high border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="0000 0000 0000 0000" type="text"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant/40">lock</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">Expiry Date</label>
+<input class="w-full bg-surface-container-high border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="MM/YY" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-label uppercase tracking-tighter text-on-surface-variant">CVC</label>
+<input class="w-full bg-surface-container-high border-none focus:ring-0 border-b-2 border-transparent focus:border-primary px-4 py-3 text-on-surface placeholder-on-surface-variant/30 rounded-lg transition-all" placeholder="123" type="text"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<div class="flex flex-wrap gap-8 py-8 opacity-60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">verified_user</span>
+<span class="text-xs font-label uppercase tracking-widest">Bank-Level Security</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">local_shipping</span>
+<span class="text-xs font-label uppercase tracking-widest">Insured Global Delivery</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">sync</span>
+<span class="text-xs font-label uppercase tracking-widest">30-Day Noir Guarantee</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary -->
+<aside class="lg:col-span-5">
+<div class="sticky top-32 bg-surface-container p-8 rounded-2xl noir-shadow border border-white/5">
+<h3 class="text-xl font-headline font-bold mb-8">Order Summary</h3>
+<div class="space-y-6 mb-8">
+<!-- Product Item 1 -->
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container-highest rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Luminous Tech Item" class="w-full h-full object-cover" data-alt="close-up of a sleek futuristic electronic device with metallic finish and soft glowing blue interface details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0QuwkDPA1vJ6CRIpSv0CZ8Cz5TmQ97IWY3JlxOIh631zQziI0u2sdbZmTdKaW0JTI7E4PCA39Cwiz3faI1bBTZkhDqEuwI7DYiPNyvejFjtFpuHXXLH5h1fHyLo5XfIJEI6QQplryK5DvBvIy-qKlZERqebZS-637xkNaOzuSAL5gLbLP6CtzK9_cnooEXIugYTNrOglgn0tSddEIeJ6F4y0-N7gZu25myIqNIT1LkapiB_Nx5lBCGGgUM4O25fOHnFj6pwlx4SAZ"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<h4 class="font-bold text-on-surface leading-tight">LUMINOUS Core-X</h4>
+<p class="text-xs text-on-surface-variant uppercase tracking-tighter mt-1">Midnight Black / 1TB</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="text-sm text-on-surface-variant">Qty: 1</span>
+<span class="font-bold text-primary">$1,299.00</span>
+</div>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container-highest rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Luminous Accessory" class="w-full h-full object-cover" data-alt="minimalist design protective case for high-end electronics in matte charcoal finish on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdxvixhIff8kAgdTg-BmgP4oY6s8R5Stl6NS3ryScYULeIMrXVY-xNQeyCVfzlOKAzxkDzaLv2IcNNyB06B6hN7fbaDy3R4QGjSZYn3i5lyn1qWzebvrLrTWXOZdqUQ5jOW6mjYMsQWBLVmImpeBy39ncPsuVZKvrcgkVQ60i3lFdidf8tFNM6LeAKpcAlUaZxQ-7MGoSLcimXomDqXosCUIKqUukkT4c-98wH52pwqwx_toh-bQzDbXzuiEJvUkx6nrSv0pWfwDIF"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<h4 class="font-bold text-on-surface leading-tight">Noir Stealth Case</h4>
+<p class="text-xs text-on-surface-variant uppercase tracking-tighter mt-1">Limited Edition</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="text-sm text-on-surface-variant">Qty: 1</span>
+<span class="font-bold text-primary">$149.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Totals -->
+<div class="border-t border-white/5 pt-8 space-y-4">
+<div class="flex justify-between text-on-surface-variant text-sm">
+<span>Subtotal</span>
+<span>$1,448.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant text-sm">
+<span>Shipping</span>
+<span class="text-tertiary">FREE</span>
+</div>
+<div class="flex justify-between text-on-surface-variant text-sm">
+<span>Taxes</span>
+<span>$115.84</span>
+</div>
+<div class="flex justify-between text-xl font-headline font-extrabold pt-4 border-t border-white/5">
+<span>Total</span>
+<span class="text-primary">$1,563.84</span>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full mt-10 blue-glow text-on-primary font-headline font-bold py-5 rounded-lg text-lg uppercase tracking-widest transform transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-3 group">
+                        Complete Purchase
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="text-[10px] text-center text-on-surface-variant/40 mt-6 font-label uppercase tracking-widest leading-relaxed">
+                        By clicking complete purchase, you agree to our Terms of Service and Privacy Policy. All transactions are encrypted.
+                    </p>
+</div>
+<!-- Secondary Trust Note -->
+<div class="mt-8 px-4 flex items-start gap-4 text-on-surface-variant/60">
+<span class="material-symbols-outlined text-tertiary">verified</span>
+<p class="text-xs leading-relaxed">
+                        LUMINOUS Noir uses industry-standard 256-bit SSL encryption. Your financial information is never stored on our servers.
+                    </p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Success Modal State (Hidden by default, used for visualization of transition) -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center bg-surface/95 backdrop-blur-2xl pointer-events-none opacity-0">
+<div class="text-center space-y-6">
+<div class="w-24 h-24 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-8">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="text-4xl font-headline font-black tracking-tighter uppercase">Order Confirmed</h2>
+<p class="text-on-surface-variant text-lg">Welcome to the Luminous collective.</p>
+<button class="mt-8 px-12 py-4 bg-surface-container-highest rounded-lg font-headline font-bold uppercase tracking-widest hover:bg-surface-bright transition-colors">Track Shipment</button>
+</div>
+</div>
+<footer class="bg-[#131313] dark:bg-[#131313] w-full py-12 px-8 mt-24">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto space-y-4 md:space-y-0">
+<span class="text-lg font-bold text-white font-headline">LUMINOUS</span>
+<div class="flex gap-8">
+<a class="text-gray-500 hover:text-white transition-colors text-sm font-label uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="text-gray-500 hover:text-white transition-colors text-sm font-label uppercase tracking-widest" href="#">Terms of Service</a>
+<a class="text-gray-500 hover:text-white transition-colors text-sm font-label uppercase tracking-widest" href="#">Contact Support</a>
+</div>
+<p class="text-gray-500 text-sm font-label uppercase tracking-widest">© 2024 Luminous Noir. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
